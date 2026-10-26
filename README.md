@@ -30,6 +30,19 @@ By hand: copy every folder under `skills/` into `~/.claude/skills/`.
 | `statistical-physicist` | Think and work like an expert Statistical Physicist. |
 | `statistician` | Think and work like an expert Statistician. |
 
+## How to help, only as much as you like
+
+Nothing here reports back: no telemetry, no hooks, no first-run notice. The one thing a maintainer cannot see is
+what a persona did for you. If you want to send that, open an issue at
+https://github.com/max0wellseltzer-wow/science-personas/issues with three lines: the prompt you gave, what the
+skill did, what you expected instead. Name the version (`v0.1.0`, from `.claude-plugin/plugin.json`). A star tells
+the maintainer the pack is being used at all. That is the whole list.
+
+## See also
+
+The same publisher's [skill-maestro](https://github.com/max0wellseltzer-wow/skill-maestro) picks skills for a
+task from whatever library you have, these fourteen included, and keeps receipts of what was really used.
+
 ## License
 
 MIT; see `LICENSE`. 2026 max0wellseltzer-wow (this selection and its manifests). The skills themselves are Copyright (c) 2026 K-Dense, Inc., MIT License, from https://github.com/K-Dense-AI/scientific-agents (each skill folder's SOURCE.txt names the commit).
