@@ -1,0 +1,14 @@
+{
+  "name": "science-personas",
+  "owner": {
+    "name": "max0wellseltzer-wow"
+  },
+  "description": "Fourteen expert-persona skills (statistics, probability, causal inference, ML research, operations research, climate risk, security research, research software, actuarial science, network science, statistical physics): think like the expert, name the failure modes first. Text-only, no scripts. Written by K-Dense, Inc. (MIT), selected here; they mention no owner, no workspace and no machine.",
+  "plugins": [
+    {
+      "name": "science-personas",
+      "source": "./",
+      "description": "Fourteen expert-persona skills (statistics, probability, causal inference, ML research, operations research, climate risk, security research, research software, actuarial science, network science, statistical physics): think like the expert, name the failure modes first. Text-only, no scripts. Written by K-Dense, Inc. (MIT), selected here; they mention no owner, no workspace and no machine."
+    }
+  ]
+}

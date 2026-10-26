@@ -1,0 +1,32 @@
+{
+  "name": "science-personas",
+  "version": "0.1.0",
+  "description": "Fourteen expert-persona skills (statistics, probability, causal inference, ML research, operations research, climate risk, security research, research software, actuarial science, network science, statistical physics): think like the expert, name the failure modes first. Text-only, no scripts. Written by K-Dense, Inc. (MIT), selected here; they mention no owner, no workspace and no machine.",
+  "author": {
+    "name": "max0wellseltzer-wow"
+  },
+  "license": "MIT",
+  "keywords": [
+    "personas",
+    "statistics",
+    "science",
+    "research",
+    "claude-code"
+  ],
+  "skills": [
+    "./skills/actuarial-scientist",
+    "./skills/bayesian-statistician",
+    "./skills/causal-inference-scientist",
+    "./skills/climate-risk-analyst",
+    "./skills/computer-security-researcher",
+    "./skills/data-scientist",
+    "./skills/machine-learning-researcher",
+    "./skills/mathematical-statistician",
+    "./skills/network-scientist",
+    "./skills/operations-researcher",
+    "./skills/probabilist",
+    "./skills/research-software-engineer",
+    "./skills/statistical-physicist",
+    "./skills/statistician"
+  ]
+}
