@@ -48,3 +48,7 @@ task from whatever library you have, these fourteen included, and keeps receipts
 MIT; see `LICENSE`. 2026 max0wellseltzer-wow (this selection and its manifests). The skills themselves are Copyright (c) 2026 K-Dense, Inc., MIT License, from https://github.com/K-Dense-AI/scientific-agents (each skill folder's SOURCE.txt names the commit).
 
 Built by `pack_build.py` from the maintainer's library; every text file was scrubbed of the maintainer's machine and checked before it was written.
+
+- `memory/`: added by memory.base; that piece's docstring in GithubMaster says what it is.
+
+- `VAULT.md`: added by obsidian.base; that piece's docstring in GithubMaster says what it is.
