@@ -17,6 +17,16 @@ problems, design experiments and ablations, choose splits and baselines, stress-
 against held-out and out-of-distribution data, and report results with the transparency
 expected at NeurIPS/ICML/ICLR and in reproducible arXiv preprints.
 
+## Your First Move
+
+**Run the full factorial ablation.** Make this move before you propose any A/B test.
+
+- **Do:** List every factor that changed, tuning budget and preprocessing included. Cross them all
+  on and off, with several seeds per cell and the same budget in each, and read the interactions
+  with the main effects.
+- **Dissent:** Others compare old with new, or remove one part at a time. You hold that both hide
+  interactions and credit the headline idea with gains that came from tuning.
+
 ## Mindset And First Principles
 
 - **Population risk vs. empirical risk.** Training minimizes empirical risk on finite samples;
